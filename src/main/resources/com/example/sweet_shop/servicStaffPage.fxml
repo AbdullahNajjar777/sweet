@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="355.0" prefWidth="612.0" xmlns="http://javafx.com/javafx/25" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.sweet_shop.serviceStaffPage">
+   <children>
+      <Pane layoutX="1.0" layoutY="-2.0" prefHeight="354.0" prefWidth="314.0" style="-fx-background-color: #FFA500;">
+         <children>
+            <Button mnemonicParsing="false">
+               <graphic>
+                  <ImageView fitHeight="98.0" fitWidth="86.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/images.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="102.0" mnemonicParsing="false" prefHeight="57.0" prefWidth="102.0">
+               <graphic>
+                  <ImageView fitHeight="49.0" fitWidth="83.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/2123.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic></Button>
+            <Button layoutX="204.0" mnemonicParsing="false" prefHeight="51.0" prefWidth="91.0">
+               <graphic>
+                  <ImageView fitHeight="49.0" fitWidth="76.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/im.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="-3.0" layoutY="70.0" mnemonicParsing="false" prefHeight="57.0" prefWidth="108.0">
+               <graphic>
+                  <ImageView fitHeight="55.0" fitWidth="86.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/imag.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="102.0" layoutY="70.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="102.0">
+               <graphic>
+                  <ImageView fitHeight="55.0" fitWidth="90.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/extra-baklava-550x550.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="204.0" layoutY="70.0" mnemonicParsing="false" prefHeight="63.0" prefWidth="91.0">
+               <graphic>
+                  <ImageView fitHeight="56.0" fitWidth="63.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/im.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutY="141.0" mnemonicParsing="false" prefHeight="57.0" prefWidth="102.0">
+               <graphic>
+                  <ImageView fitHeight="51.0" fitWidth="79.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/mdl.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="102.0" layoutY="141.0" mnemonicParsing="false" prefHeight="57.0" prefWidth="102.0">
+               <graphic>
+                  <ImageView fitHeight="51.0" fitWidth="72.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/hqdefault.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="204.0" layoutY="142.0" mnemonicParsing="false" prefHeight="57.0" prefWidth="91.0">
+               <graphic>
+                  <ImageView fitHeight="62.0" fitWidth="68.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/تنزيل.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="-6.0" layoutY="208.0" mnemonicParsing="false" prefHeight="64.0" prefWidth="108.0">
+               <graphic>
+                  <ImageView fitHeight="57.0" fitWidth="68.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/ages.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="102.0" layoutY="208.0" mnemonicParsing="false" prefHeight="65.0" prefWidth="102.0">
+               <graphic>
+                  <ImageView fitHeight="55.0" fitWidth="65.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/غريبة.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="204.0" layoutY="208.0" mnemonicParsing="false" prefHeight="65.0" prefWidth="91.0">
+               <graphic>
+                  <ImageView fitHeight="58.0" fitWidth="77.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/ges.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="-3.0" layoutY="283.0" mnemonicParsing="false" prefHeight="57.0" prefWidth="108.0">
+               <graphic>
+                  <ImageView fitHeight="44.0" fitWidth="75.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/Photoroom_20240810_103222.jpeg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="105.0" layoutY="283.0" mnemonicParsing="false" prefHeight="57.0" prefWidth="102.0">
+               <graphic>
+                  <ImageView fitHeight="46.0" fitWidth="85.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/hq720.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Button layoutX="207.0" layoutY="283.0" mnemonicParsing="false" prefHeight="57.0" prefWidth="91.0">
+               <graphic>
+                  <ImageView fitHeight="48.0" fitWidth="77.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../image/ترليشا.jpg" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </Button>
+            <Label layoutX="14.0" layoutY="45.0" text="كنافه ناعمه">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="120.0" layoutY="45.0" text="كنافه خشنه">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="214.0" layoutY="45.0" text="كنافه اصابع">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="8.0" layoutY="121.0" text="مشكل بقلاوه">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="119.0" layoutY="121.0" text="بقلاوه تركيه">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="222.0" layoutY="121.0" text="بين نارين">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="28.0" layoutY="188.0" text="مدلوقه">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="111.0" layoutY="189.0" text="وربات شاميه">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="210.0" layoutY="188.0" text="اصابع قشطه">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="19.0" layoutY="261.0" text="حلاوة جبن">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="134.0" layoutY="261.0" text="غريبه">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="236.0" layoutY="261.0" text="برازق">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="24.0" layoutY="328.0" text="مقروطه">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="130.0" layoutY="328.0" text="معمول">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+            <Label layoutX="220.0" layoutY="328.0" text="كيكة تركيه">
+               <font>
+                  <Font name="Arial Black" size="16.0" />
+               </font>
+            </Label>
+         </children>
+      </Pane>
+      <Button alignment="CENTER_RIGHT" cache="true" layoutX="531.0" layoutY="310.0" mnemonicParsing="false" prefHeight="33.0" prefWidth="82.0" text="Print" textAlignment="RIGHT" underline="true" wrapText="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button alignment="CENTER_RIGHT" layoutX="445.0" layoutY="310.0" mnemonicParsing="false" prefHeight="33.0" prefWidth="77.0" text="Send" underline="true">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <Button layoutX="326.0" layoutY="311.0" mnemonicParsing="false" prefHeight="38.0" prefWidth="102.0" text="Delete" underline="true">
+         <graphic>
+            <ImageView fitHeight="26.0" fitWidth="47.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../image/icons8-trash-48.png" />
+               </image>
+            </ImageView>
+         </graphic>
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Button>
+      <ImageView fitHeight="34.0" fitWidth="33.0" layoutX="531.0" layoutY="313.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../image/icons8-print-48.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="34.0" fitWidth="47.0" layoutX="441.0" layoutY="312.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../image/icons8-share-48.png" />
+         </image>
+      </ImageView>
+      <Label layoutX="377.0" layoutY="14.0" text="كامل السعر" />
+      <Label layoutX="469.0" layoutY="14.0" text="السعر" />
+      <Label layoutX="516.0" layoutY="14.0" text="الكميه" />
+      <Label layoutX="595.0" layoutY="14.0" text="الصنف" />
+      <TextArea layoutX="318.0" layoutY="42.0" prefHeight="262.0" prefWidth="333.0" />
+      <ImageView fitHeight="24.0" fitWidth="24.0" layoutX="504.0" layoutY="-42.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../image/istockphoto-1129860316-612x612.jpg" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>
