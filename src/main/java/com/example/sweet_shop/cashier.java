@@ -17,11 +17,10 @@ public class cashier {
         private Button btnLogout;
     @FXML
     private void onLogout(ActionEvent event) {
-        System.out.println("Logout clicked");   // بس للتجربة
-
+        System.out.println("Logout clicked");
         Main m = new Main();
         try {
-            // رجوع إلى شاشة اللوج إن الأصلية (hello-view.fxml)
+            //  (hello-view.fxml)
             m.changeScene("hello-view.fxml", 600, 400);
         } catch (IOException e) {
             e.printStackTrace();

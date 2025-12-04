@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="700.0" prefWidth="1200.0" xmlns="http://javafx.com/javafx/24.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.sweet_shop.cashier">
+   <children>
+      <Label layoutX="133.0" layoutY="-6.0" prefHeight="134.0" prefWidth="426.0" text="Cashier Dashboard" AnchorPane.bottomAnchor="572.0" AnchorPane.leftAnchor="133.0" AnchorPane.rightAnchor="641.0" AnchorPane.topAnchor="-6.0">
+         <font>
+            <Font name="System Bold" size="23.0" />
+         </font>
+      </Label>
+      <Button fx:id="btnLogout" layoutX="28.0" layoutY="632.0" mnemonicParsing="false" onAction="#onLogout" prefHeight="32.0" prefWidth="90.0" text="[⤏ Logout">
+         <font>
+            <Font size="13.0" />
+         </font>
+      </Button>
+      <Pane layoutX="18.0" layoutY="155.0" prefHeight="62.0" prefWidth="655.0" style="-fx-background-color: -fx-background-color: white;-fx-background-radius: 20;-fx-border-color: #d9d9d9;-fx-border-radius: 20;-fx-padding: 20;;">
+         <children>
+            <TextField fx:id="txtSearchInvoiceId" layoutX="14.0" layoutY="18.0" prefHeight="27.0" prefWidth="472.0" text="🔍  Invoice ID (e.g. INV-001)" />
+            <Button fx:id="btnSearch" layoutX="506.0" layoutY="14.0" mnemonicParsing="false" prefHeight="35.0" prefWidth="76.0" style="-fx-background-color: #e50e6f;" text="Search" textFill="WHITE">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Button>
+            <Button fx:id="btnRefresh" layoutX="591.0" layoutY="19.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="31.0" text="🔃" textFill="#e50e6f" />
+         </children>
+      </Pane>
+      <AnchorPane layoutY="229.0" prefHeight="275.0" prefWidth="737.0" style="-fx-background-color: -fx-background-color: white;-fx-background-radius: 20;-fx-border-color: #e5e5e5;-fx-border-radius: 20;-fx-padding: 15;;" AnchorPane.bottomAnchor="113.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="468.0" AnchorPane.topAnchor="229.0">
+         <children>
+            <Label layoutX="24.0" layoutY="14.0" prefHeight="25.0" prefWidth="64.0" text="Invoices">
+               <font>
+                  <Font name="System Bold" size="16.0" />
+               </font>
+            </Label>
+            <TableView fx:id="tblInvoices" layoutX="24.0" layoutY="50.0" prefHeight="224.0" prefWidth="676.0">
+              <columns>
+                <TableColumn fx:id="colInvoiceId" prefWidth="75.0" text="Invoice ID" />
+                <TableColumn fx:id="colDate" prefWidth="75.0" text="Date" />
+                  <TableColumn fx:id="colStatus" prefWidth="75.0" text="Status" />
+                  <TableColumn fx:id="colTotal" prefWidth="75.0" text="Total" />
+                  <TableColumn fx:id="colProduct" prefWidth="75.0" text="Product" />
+                  <TableColumn fx:id="colStaffId" prefWidth="75.0" text="Staff ID" />
+                  <TableColumn fx:id="colCashierId" prefWidth="75.0" text="Cashier ID" />
+                  <TableColumn fx:id="colEdit" prefWidth="75.0" />
+                  <TableColumn fx:id="colDelete" prefWidth="75.0" />
+              </columns>
+            </TableView>
+         </children>
+      </AnchorPane>
+      <AnchorPane layoutX="741.0" layoutY="30.0" prefHeight="558.0" prefWidth="436.0" style="-fx-background-color: -fx-background-color: #ffeaf5; -fx-background-radius: 15; -fx-border-color: #f4c4dd; -fx-border-radius: 15; -fx-padding: 15;">
+         <children>
+            <Label layoutX="14.0" layoutY="14.0" prefHeight="25.0" prefWidth="102.0" text="Selected Invoice" textFill="#e50e6f">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblSelectedInvoiceId" layoutX="20.0" layoutY="39.0" prefHeight="32.0" prefWidth="90.0" text="INV-002">
+               <font>
+                  <Font name="System Bold" size="22.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblStatusBadge" layoutX="337.0" layoutY="27.0" prefHeight="25.0" prefWidth="64.0" text="PENDING" AnchorPane.topAnchor="27.0">
+               <font>
+                  <Font name="System Bold" size="13.0" />
+               </font>
+            </Label>
+            <Line endX="217.0" endY="-9.0" layoutX="183.0" layoutY="91.0" startX="-164.0" startY="-9.0" stroke="#00000036" />
+            <Label layoutX="40.0" layoutY="139.0" prefHeight="25.0" prefWidth="116.0" text="🗒 ORDER ITEMS" textFill="#000000b1">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <AnchorPane fx:id="vboxOrderItems" layoutX="27.0" layoutY="172.0" prefHeight="62.0" prefWidth="366.0" style="-fx-background-color: #e6e1e3; -fx-background-radius: 15; -fx-border-radius: 15; -fx-padding: 8 15 8 15; -fx-background-radius: 15;">
+               <children>
+                  <Label layoutX="30.0" layoutY="6.0" prefHeight="20.0" prefWidth="50.0" text="Kunafa">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="30.0" layoutY="31.0" prefHeight="20.0" prefWidth="102.0" text="Qty: 1 × $10.00">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="291.0" layoutY="23.0" prefHeight="20.0" prefWidth="50.0" text="\$10.00">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+            <AnchorPane fx:id="vboxOrderItems" layoutX="27.0" layoutY="245.0" prefHeight="62.0" prefWidth="366.0" style="-fx-background-color: #e6e1e3; -fx-background-radius: 15; -fx-border-radius: 15; -fx-padding: 8 15 8 15; -fx-background-radius: 15;">
+               <children>
+                  <Label layoutX="30.0" layoutY="6.0" prefHeight="20.0" prefWidth="64.0" text="Cupcake">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="30.0" layoutY="31.0" prefHeight="20.0" prefWidth="102.0" text="Qty: 2× $10.00">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="291.0" layoutY="23.0" prefHeight="20.0" prefWidth="50.0" text="\$20.00">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+               </children>
+            </AnchorPane>
+            <Line endX="217.0" endY="-9.0" layoutX="186.0" layoutY="344.0" startX="-164.0" startY="-9.0" stroke="#00000036" />
+            <Label layoutX="26.0" layoutY="354.0" text="Total Amount">
+               <font>
+                  <Font size="15.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblTotalAmount" layoutX="328.0" layoutY="347.0" text="\$30.00" textFill="#e50e6fe3">
+               <font>
+                  <Font name="System Bold" size="24.0" />
+               </font>
+            </Label>
+            <Label layoutX="41.0" layoutY="382.0" prefHeight="25.0" prefWidth="90.0" text="👤 Service Staff" />
+            <Label fx:id="lblServiceStaff" layoutX="48.0" layoutY="407.0" prefHeight="21.0" prefWidth="76.0" text="STAFF-001">
+               <font>
+                  <Font size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="lblDateIssued" layoutX="43.0" layoutY="453.0" prefHeight="17.0" prefWidth="163.0" text="December 4th, 2025 5:52 PM" />
+            <Label layoutX="47.0" layoutY="436.0" prefHeight="17.0" prefWidth="79.0" text="📅 Date Issued" />
+            <Label layoutX="208.0" layoutY="386.0" prefHeight="17.0" prefWidth="64.0" text="👤 Cashier" />
+            <Label fx:id="lblCashier" layoutX="218.0" layoutY="409.0" text="Pending" />
+            <Button fx:id="btnMarkAsPaid" layoutX="37.0" layoutY="480.0" mnemonicParsing="false" prefHeight="45.0" prefWidth="362.0" style="-fx-background-color: #e50e6f;" text="✔ Mark as Paid" textFill="WHITE">
+               <font>
+                  <Font name="System Bold" size="20.0" />
+               </font>
+            </Button>
+         </children>
+      </AnchorPane>
+      <ImageView fitHeight="82.0" fitWidth="116.0" layoutX="28.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../image/45014da3-3b56-42e0-9228-97ad630a9723.png" />
+         </image>
+      </ImageView>
+   </children>
+</AnchorPane>
