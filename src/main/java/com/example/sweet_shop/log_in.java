@@ -43,7 +43,7 @@ public class log_in {
         if (user.equals("tahseen.c") && pass.equals("123")) {
             Wrong_entry.setText("success");
             if( user.endsWith(".c")){
-            m.changeScene("cashier.fxml",600,400);}
+            m.changeScene("cashier.fxml",1200,700);}
              else if(user.endsWith(".s")){
               m.changeScene("serviceStaffPage.fxml",600,400);
             }
